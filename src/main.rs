@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-android-gradle — CLI over the AndroidGradle entity store.
 //!
 //! Commands per entity (task (Task), dependency (Dependency)):

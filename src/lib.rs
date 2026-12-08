@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-android-gradle: Android Gradle build model.
 //!
 //! Real implementation: tasks, dependencies, validation.
