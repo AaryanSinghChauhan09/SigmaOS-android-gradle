@@ -1,6 +1,6 @@
 ---
 name: sigmaos-android-gradle-maintenance
-description: Maintain SigmaOS-android-gradle (system): Android Gradle build model.
+description: "Maintain SigmaOS-android-gradle (system): Android Gradle build model."
 ---
 
 # SigmaOS-android-gradle Maintenance & Parity Skill
