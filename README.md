@@ -1,6 +1,6 @@
 # SigmaOS-android-gradle
 
-GitHub description is a placeholder; component scope remains unclassified.
+Android Gradle build model.
 
 - **Category:** Compilers
 - **Engine:** compiler_toolchain
