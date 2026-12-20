@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Android Gradle build model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-android-gradle` · Version `0.1.0` · Kind `compiler_toolchain` · Category `Compilers`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
