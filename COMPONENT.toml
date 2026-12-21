@@ -7,7 +7,7 @@ description = "Android Gradle build model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-android-gradle"]
 depends_on = []
 
 [maturity]
