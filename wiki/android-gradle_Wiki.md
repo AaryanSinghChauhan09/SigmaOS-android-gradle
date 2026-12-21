@@ -4,7 +4,7 @@ Android Gradle build model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-android-gradle`
 - **Maturity:** Implemented
 - **Language:** rust
 
